@@ -2,7 +2,7 @@
 title: "I Pray for a Few Days and Then Stop"
 slug: i-pray-for-a-few-days-and-then-stop
 date: 2026-11-30
-status: draft
+status: published
 description: "You pray for a few days and then stop because nothing holds the moment. Here is what breaks on day four, and how to make prayer the default."
 keywords: how to stay consistent in prayer, i pray for a few days and then stop, prayer streak, consistent prayer life
 ---
