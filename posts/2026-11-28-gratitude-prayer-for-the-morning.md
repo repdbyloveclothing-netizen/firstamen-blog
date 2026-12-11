@@ -2,7 +2,7 @@
 title: "A Gratitude Prayer for the Morning"
 slug: gratitude-prayer-for-the-morning
 date: 2026-11-28
-status: draft
+status: published
 description: "A short gratitude prayer for the morning, plus simple ways to notice what God has already given you before the day gets loud."
 keywords: gratitude prayer, gratitude prayer for the morning, morning gratitude prayer, thankfulness prayer
 ---
