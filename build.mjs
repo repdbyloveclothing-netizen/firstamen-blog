@@ -11,12 +11,14 @@ import * as cheerio from 'cheerio';
 // HeyCatch blog key: publishable (read-only, this site's published articles only), safe in source.
 const KEY = process.env.HEYCATCH_API_KEY || 'hck_lv_04c05753d17dd77c9e641ac0';
 const API = (process.env.HEYCATCH_API_BASE || 'https://api.heycatch.ai/v1').replace(/\/$/, '');
-// Where this blog is served. When you move it to your own domain, change this one line
-// (for example 'https://blog.repdbylove.com') and every canonical link and the sitemap follow.
-const BASE_URL = (process.env.BASE_URL || 'https://repdbyloveclothing-netizen.github.io/firstamen-blog').replace(/\/$/, '');
+// Where this blog is served. Cloudflare serves this GitHub Pages build at repdbylove.com/firstamen/blog/,
+// so every canonical link and the sitemap use that address. Change this one line to move it again.
+const BASE_URL = (process.env.BASE_URL || 'https://repdbylove.com/firstamen/blog').replace(/\/$/, '');
 const SITE_LANG = 'en';
 const OUT = process.env.OUT_DIR || '_site';
-const BASE_PATH = new URL(BASE_URL).pathname.replace(/\/$/, ''); // '/firstamen-blog' or ''
+const BASE_PATH = new URL(BASE_URL).pathname.replace(/\/$/, ''); // '/firstamen/blog'
+// Where GitHub Pages itself hosts the build (visitors who land there are sent to BASE_URL).
+const GITHUB_PATH = '/firstamen-blog';
 const PLAY = 'https://play.google.com/store/apps/details?id=com.rork.firstamen';
 const SITE = 'https://repdbylove.com';
 // Google Search Console ownership check (shown in the page head so Google can verify the site).
@@ -260,6 +262,7 @@ function shell({ title, desc, type, canonical, head = '', cls, main, robots, her
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google-site-verification" content="${GOOGLE_VERIFY}">
+<script>if(/\.github\.io$/.test(location.hostname))location.replace('${BASE_URL}'+location.pathname.replace('${GITHUB_PATH}','')+location.search+location.hash)</script>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${robots ? `<meta name="robots" content="${robots}">\n` : ''}${canonical ? `<link rel="canonical" href="${esc(canonical)}">\n` : ''}<meta property="og:title" content="${esc(title)}">
@@ -286,8 +289,8 @@ document.addEventListener('click', function (e) {
   var u; try { u = new URL(a.getAttribute('href'), location.href); } catch (x) { return; }
   var sec = a.closest('header') ? 'header' : a.closest('footer') ? 'footer' : a.closest('section[id]') ? a.closest('section[id]').id : a.closest('article') ? 'article' : 'page';
   if (u.hostname === 'play.google.com') analytics.trackEvent('play_click', { location: sec, page: page });
+  else if (u.pathname.indexOf('${BASE_PATH}/') === 0) analytics.trackEvent('blog_link_click', { location: sec, page: page });
   else if (u.hostname === 'repdbylove.com' && u.pathname.indexOf('/firstamen') === 0) analytics.trackEvent('site_link_click', { location: sec, page: page, to: u.pathname + u.hash });
-  else if (u.pathname.indexOf('/firstamen-blog') === 0) analytics.trackEvent('blog_link_click', { location: sec, page: page });
 }, true);
 var pr = document.getElementById('pricing');
 if (pr && 'IntersectionObserver' in window) {
