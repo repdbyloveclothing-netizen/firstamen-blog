@@ -1,6 +1,6 @@
 # How posts in this folder work
 
-Every `.md` file here is an article for the FirstAmen blog. Nothing is published until you say so.
+Every `.md` file here is an article for the Jericho blog. Nothing is published until you say so.
 
 ## Draft, then live
 

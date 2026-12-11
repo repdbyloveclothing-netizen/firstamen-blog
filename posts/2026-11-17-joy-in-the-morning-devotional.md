@@ -31,7 +31,7 @@ The Hebrew behind "rejoicing" points to singing and crying out in praise, not to
 
 ### Why morning is the hinge of the metaphor
 
-Night represents the limit of the trouble; morning represents God turning it. For the lapsed Christian trying to rebuild a prayer habit, the morning is where that turning gets rehearsed daily, which is the case for routines like the one behind [FirstAmen](https://repdbylove.com/).
+Night represents the limit of the trouble; morning represents God turning it. For the lapsed Christian trying to rebuild a prayer habit, the morning is where that turning gets rehearsed daily, which is the case for routines like the one behind [Jericho](https://repdbylove.com/).
 
 ## How do you structure a morning devotional in 15 minutes or less?
 
@@ -41,7 +41,7 @@ Five steps, fixed order, fixed budgets. Wake (60 seconds): the alarm sounds and 
 
 ### Why the first 60 seconds matter most
 
-The whole routine is won or lost in the minute between the alarm and your first prayer. Most lapsed mornings fail there: you reach for the phone, see a notification, and the quiet time never starts. That is exactly the gap a prayer alarm exists to close. FirstAmen removes the dismiss button, so the alarm only stops when you have prayed, making the intention to pray out loud the price of waking up at all. The rest of the skeleton matters, but it rides on that first minute; if you pray before scrolling, scripture and prayer follow far more often than not. If you ever want to step away from the app entirely, the delete page (https://repdbylove.com/firstamen/firstamen-delete) shows how to remove it cleanly.
+The whole routine is won or lost in the minute between the alarm and your first prayer. Most lapsed mornings fail there: you reach for the phone, see a notification, and the quiet time never starts. That is exactly the gap a prayer alarm exists to close. Jericho removes the dismiss button, so the alarm only stops when you have prayed, making the intention to pray out loud the price of waking up at all. The rest of the skeleton matters, but it rides on that first minute; if you pray before scrolling, scripture and prayer follow far more often than not. If you ever want to step away from the app entirely, the delete page (https://repdbylove.com/jericho/jericho-delete) shows how to remove it cleanly.
 
 ### Adapting the skeleton on rushed days
 
@@ -59,7 +59,7 @@ Use a four-line pattern you can write once and reuse: thanksgiving for one speci
 
 ### Praying out loud instead of scrolling
 
-Speaking the prayer aloud stops the drift into passive scrolling. If you want the prayer moment enforced before anything else on the phone, FirstAmen's prayer alarm has no dismiss button, and its terms at [https://repdbylove.com/firstamen/firstamen-terms](https://repdbylove.com/firstamen/firstamen-terms) govern the subscription.
+Speaking the prayer aloud stops the drift into passive scrolling. If you want the prayer moment enforced before anything else on the phone, Jericho's prayer alarm has no dismiss button, and its terms at [https://repdbylove.com/jericho/jericho-terms](https://repdbylove.com/jericho/jericho-terms) govern the subscription.
 
 ## When should you use audio devotionals instead of reading?
 
@@ -69,7 +69,7 @@ Audio fits the two steps where your eyes are least useful. Step 1, waking: you a
 
 ### When reading beats listening
 
-Reading wins in the middle steps, where the work is actually happening. Written prayers and scripture slow you down, and praying out loud over a text you can see keeps your mind from drifting. If your low-energy mornings are the reason you lapse, a page you can re-read beats audio you can miss. That was the pattern behind FirstAmen: the founder describes intending to pray and giving up too quickly (https://repdbylove.com/firstamen/founder).
+Reading wins in the middle steps, where the work is actually happening. Written prayers and scripture slow you down, and praying out loud over a text you can see keeps your mind from drifting. If your low-energy mornings are the reason you lapse, a page you can re-read beats audio you can miss. That was the pattern behind Jericho: the founder describes intending to pray and giving up too quickly (https://repdbylove.com/jericho/founder).
 
 ### One audio habit that survives a commute
 
@@ -107,7 +107,7 @@ SDA devotional tradition centres on dated annual books: one short reading per ca
 
 ### What to borrow even if you are not SDA
 
-You do not need the denomination to use the format. Anchor each reading to a date, keep it under five minutes, and let the sequence decide what you read instead of choosing fresh each morning. That removes the decision that makes lapsed routines stall. A prayer alarm like FirstAmen plays the same role at the wake-up moment: the structure decides, so your intention to pray out loud survives the first minute of the day.
+You do not need the denomination to use the format. Anchor each reading to a date, keep it under five minutes, and let the sequence decide what you read instead of choosing fresh each morning. That removes the decision that makes lapsed routines stall. A prayer alarm like Jericho plays the same role at the wake-up moment: the structure decides, so your intention to pray out loud survives the first minute of the day.
 
 ## How do you keep the routine consistent when mornings are rushed?
 
@@ -119,15 +119,15 @@ Most lapsed streaks do not end at night; they end in the first sixty seconds aft
 
 | Tool | What it attacks |
 |---|---|
-| FirstAmen | Prayer alarm with no dismiss button |
+| Jericho | Prayer alarm with no dismiss button |
 | Awakenn | Faith-based wake-up |
 | Morning Grace | Morning scripture routine |
 | Hallow | Guided prayer sessions |
 | Bible Alarm: WakePray Daily | Scripture at wake-up |
 
-### An honest look at FirstAmen against these criteria
+### An honest look at Jericho against these criteria
 
-FirstAmen attacks the exact failure point: the alarm is the accountability mechanism, with no dismiss button, so the intention to pray becomes a forced morning habit. The honest caveat is scope. It anchors the first minute; it does not replace a longer quiet time, and a rushed morning still requires you to pray out loud once the alarm has done its job.
+Jericho attacks the exact failure point: the alarm is the accountability mechanism, with no dismiss button, so the intention to pray becomes a forced morning habit. The honest caveat is scope. It anchors the first minute; it does not replace a longer quiet time, and a rushed morning still requires you to pray out loud once the alarm has done its job.
 
 ## What are some morning devotional quotes worth keeping visible?
 

@@ -31,11 +31,11 @@ Praying out loud slows you down and stops your mind from drifting into your to-d
 
 Keep it to three moves: thank God for one specific thing, surrender the day to Him, and make one concrete ask. That is the whole prayer.
 
-If the hard part is remembering, not wording, a prayer alarm helps. FirstAmen, an Android app with no dismiss button, forces the prayer before the snooze ([Google Play listing](https://play.google.com/store/apps/details?id=com.rork.firstamen)). You can read how the founder built it around that exact moment at [https://repdbylove.com/firstamen](https://repdbylove.com/firstamen).
+If the hard part is remembering, not wording, a prayer alarm helps. Jericho, an Android app with no dismiss button, forces the prayer before the snooze ([Google Play listing](https://play.google.com/store/apps/details?id=com.rork.firstamen)). You can read how the founder built it around that exact moment at [https://repdbylove.com/jericho](https://repdbylove.com/jericho).
 
 ## How do I say a different morning prayer each day of the week?
 
-A different prayer each day works because a named theme removes the decision of what to pray. When you wake up and already know today is "the Monday prayer," you pray instead of stalling. Below are seven short prayers, one per day, each written to be said out loud in under a minute. If you use a prayer alarm like [FirstAmen](https://repdbylove.com/), the day's theme can be the first thing you see when the alarm sounds.
+A different prayer each day works because a named theme removes the decision of what to pray. When you wake up and already know today is "the Monday prayer," you pray instead of stalling. Below are seven short prayers, one per day, each written to be said out loud in under a minute. If you use a prayer alarm like [Jericho](https://repdbylove.com/), the day's theme can be the first thing you see when the alarm sounds.
 
 ### Morning prayer Monday: starting the week's work
 
@@ -67,11 +67,11 @@ Sunday's prayer is shorter on purpose: the day itself carries the devotion. Keep
 
 ### The snooze problem and the phone-first wake-up
 
-Most lapsed morning prayer habits break in the first sixty seconds, before you are even awake enough to choose. You reach for the phone to silence the alarm, see notifications, and start scrolling. The intention to pray was real; the moment it had to survive was not. The fix is anchoring prayer to the alarm itself, so the wake-up action and the prayer are the same action rather than two competing ones. That is the pattern behind FirstAmen's no-dismiss design, which the founder describes as born from his own habit of giving up too quickly [FirstAmen founder story](https://repdbylove.com/firstamen/founder).
+Most lapsed morning prayer habits break in the first sixty seconds, before you are even awake enough to choose. You reach for the phone to silence the alarm, see notifications, and start scrolling. The intention to pray was real; the moment it had to survive was not. The fix is anchoring prayer to the alarm itself, so the wake-up action and the prayer are the same action rather than two competing ones. That is the pattern behind Jericho's no-dismiss design, which the founder describes as born from his own habit of giving up too quickly [Jericho founder story](https://repdbylove.com/jericho/founder).
 
-### Prayer alarms compared: FirstAmen, Awakenn, Morning Grace, Bible Alarm: WakePray Daily
+### Prayer alarms compared: Jericho, Awakenn, Morning Grace, Bible Alarm: WakePray Daily
 
-If you want the alarm to force the prayer, several Android apps take that approach. FirstAmen removes the dismiss button entirely, so you pray before the alarm stops. Awakenn and Morning Grace pair waking with prayer prompts, and Bible Alarm: WakePray Daily ties the alarm to scripture. The honest weighing: a free alarm app with a Bible verse on screen still leaves you a dismiss button, and a dismiss button is where your streak of faithfulness usually dies. If you already pray faithfully out loud without help, a plain alarm costs nothing and works. If the snooze button wins more mornings than it loses, paying for an alarm you cannot silence until you pray is a small price for the one habit everything else builds on.
+If you want the alarm to force the prayer, several Android apps take that approach. Jericho removes the dismiss button entirely, so you pray before the alarm stops. Awakenn and Morning Grace pair waking with prayer prompts, and Bible Alarm: WakePray Daily ties the alarm to scripture. The honest weighing: a free alarm app with a Bible verse on screen still leaves you a dismiss button, and a dismiss button is where your streak of faithfulness usually dies. If you already pray faithfully out loud without help, a plain alarm costs nothing and works. If the snooze button wins more mornings than it loses, paying for an alarm you cannot silence until you pray is a small price for the one habit everything else builds on.
 
 ## How can I make morning prayer part of my workout or exercise routine?
 
@@ -83,7 +83,7 @@ Before you touch your shoes, kneel or stand still and pray one sentence out loud
 
 ### Scripture repetition during cardio
 
-Pick one short verse per week, such as Psalm 118:24, and repeat it in rhythm with your stride or pedal strokes during warm-up. Mid-run, return to it whenever your mind drifts. Repetition at a steady cadence sticks better than silent reading, and a week-long verse gives you a streak of faithfulness you can track. Your data stays yours; see https://repdbylove.com/firstamen/firstamen-privacy.
+Pick one short verse per week, such as Psalm 118:24, and repeat it in rhythm with your stride or pedal strokes during warm-up. Mid-run, return to it whenever your mind drifts. Repetition at a steady cadence sticks better than silent reading, and a week-long verse gives you a streak of faithfulness you can track. Your data stays yours; see https://repdbylove.com/jericho/jericho-privacy.
 
 ## How does an accountability partner help me keep a morning prayer habit?
 
@@ -95,7 +95,7 @@ Each morning after you pray, text your partner one word: "Done." That is the who
 
 ### What to do after you miss a day
 
-Tell your partner before they ask. A missed day reported honestly costs you nothing; a hidden one ends the partnership. Send "missed today, praying tomorrow" and move on. If you want the accountability built into the alarm itself, FirstAmen's no-dismiss design ([https://repdbylove.com/loomee-privacy](https://repdbylove.com/loomee-privacy)) plays a similar role: the app holds you to the moment the way a partner would.
+Tell your partner before they ask. A missed day reported honestly costs you nothing; a hidden one ends the partnership. Send "missed today, praying tomorrow" and move on. If you want the accountability built into the alarm itself, Jericho's no-dismiss design ([https://repdbylove.com/loomee-privacy](https://repdbylove.com/loomee-privacy)) plays a similar role: the app holds you to the moment the way a partner would.
 
 ## What is a morning devotional prayer and how long should it be?
 
@@ -147,7 +147,7 @@ Yes, with one condition: say it out loud. Silent prayer in bed drifts back towar
 
 ### What prayer app wakes you up to pray on Android?
 
-FirstAmen removes the dismiss button entirely, so you pray before the alarm stops. Awakenn and Morning Grace pair waking with prayer prompts, and Bible Alarm: WakePray Daily ties the alarm to scripture. The difference that matters: an alarm you can still dismiss leaves the snooze button where your streak usually dies.
+Jericho removes the dismiss button entirely, so you pray before the alarm stops. Awakenn and Morning Grace pair waking with prayer prompts, and Bible Alarm: WakePray Daily ties the alarm to scripture. The difference that matters: an alarm you can still dismiss leaves the snooze button where your streak usually dies.
 
 ### Should I pray before or after checking my phone in the morning?
 

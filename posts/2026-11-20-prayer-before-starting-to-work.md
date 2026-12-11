@@ -15,7 +15,7 @@ keywords: prayer before starting to work, catholic prayer before work, prayer fo
 - The traditional Catholic Morning Offering gives the day's prayers, works, and sufferings to God in under a minute.
 - Orthodox morning prayers, published by the Greek Orthodox Archdiocese of America, pair a day-offering with the Jesus Prayer on the commute.
 - Anxious mornings call for naming the specific worry out loud rather than praying generally about the day.
-- Anchoring prayer to the alarm, as FirstAmen does with no dismiss button, removes the willpower decision at wake-up.
+- Anchoring prayer to the alarm, as Jericho does with no dismiss button, removes the willpower decision at wake-up.
 
 A good prayer before starting to work is short, said out loud, and specific to your morning: a Catholic offering of the day's work, an Orthodox invocation of the Spirit, or one line asked before a hospital shift. Below are complete texts for each tradition and setting, plus how to make the habit stick.
 
@@ -33,11 +33,11 @@ Say it before opening email, not after. The order matters: the prayer sets the i
 
 ### Why short and specific beats long and generic
 
-A prayer you actually say daily beats a beautiful one you skip. The [Catechism of the Catholic Church](https://www.vatican.va/archive/ENG0015/_INDEX.HTM) teaches that prayer should be woven into the ordinary moments of the day, including the morning offering of one's work. If you keep breaking the habit at the wake-up moment, a prayer alarm like [FirstAmen](https://repdbylove.com/firstamen) makes the prayer the first thing you do.
+A prayer you actually say daily beats a beautiful one you skip. The [Catechism of the Catholic Church](https://www.vatican.va/archive/ENG0015/_INDEX.HTM) teaches that prayer should be woven into the ordinary moments of the day, including the morning offering of one's work. If you keep breaking the habit at the wake-up moment, a prayer alarm like [Jericho](https://repdbylove.com/jericho) makes the prayer the first thing you do.
 
 ## What Catholic prayer can I say before work?
 
-Catholics have a short traditional prayer for the start of the workday: an offering of the day's labour to God. It takes under a minute to pray out loud, which matters if you are trying to build a streak of faithfulness instead of another abandoned morning routine. Our founder wrote about giving up too quickly at exactly this moment (https://repdbylove.com/firstamen/founder).
+Catholics have a short traditional prayer for the start of the workday: an offering of the day's labour to God. It takes under a minute to pray out loud, which matters if you are trying to build a streak of faithfulness instead of another abandoned morning routine. Our founder wrote about giving up too quickly at exactly this moment (https://repdbylove.com/jericho/founder).
 
 ### The traditional Catholic prayer before work, full text
 
@@ -65,7 +65,7 @@ Then close with: Lord Jesus Christ, Son of God, have mercy on me, a sinner. Amen
 
 ### Praying the Jesus Prayer on the commute
 
-The Jesus Prayer, "Lord Jesus Christ, Son of God, have mercy on me," fits the bus or train because it needs no book and no screen. Repeat it quietly with your breath. If you keep missing the morning moment itself, that is a wake-up problem, not a prayer problem, which is the gap [FirstAmen](https://repdbylove.com/) was built to close.
+The Jesus Prayer, "Lord Jesus Christ, Son of God, have mercy on me," fits the bus or train because it needs no book and no screen. Repeat it quietly with your breath. If you keep missing the morning moment itself, that is a wake-up problem, not a prayer problem, which is the gap [Jericho](https://repdbylove.com/) was built to close.
 
 ## How do I pray for guidance before work when I'm anxious?
 
@@ -77,7 +77,7 @@ Anxiety before work usually comes from one specific thing: a conversation you're
 
 "By name" is the hinge. Praying "Lord, help me with everything today" gives anxiety nowhere to go; praying "Lord, I'm afraid of the meeting at ten" puts the worry where you can hand it over. If you can't name it yet, pray until you can.
 
-Anxiety peaks at the wake-up moment, which is why FirstAmen's prayer alarm has no dismiss button. You pray before the day starts arguing back. Details on how the app handles your data are in the [FirstAmen privacy policy](https://repdbylove.com/firstamen/firstamen-privacy).
+Anxiety peaks at the wake-up moment, which is why Jericho's prayer alarm has no dismiss button. You pray before the day starts arguing back. Details on how the app handles your data are in the [Jericho privacy policy](https://repdbylove.com/jericho/jericho-privacy).
 
 ## What prayer fits a nurse or hospital worker starting a shift?
 
@@ -91,7 +91,7 @@ The closing line echoes Proverbs 16:3, "Commit to the Lord whatever you do, and 
 
 ### Praying between the parking lot and the ward
 
-You do not need a quiet room. Pray it out loud in the elevator or sitting in the car before the engine goes off; speaking it takes under thirty seconds and keeps your phone in your pocket instead of your face. If your alarm is the first thing you touch each morning, a prayer alarm like FirstAmen puts this moment before the scroll, and your prayer streak starts in the parking lot, not at the bedside.
+You do not need a quiet room. Pray it out loud in the elevator or sitting in the car before the engine goes off; speaking it takes under thirty seconds and keeps your phone in your pocket instead of your face. If your alarm is the first thing you touch each morning, a prayer alarm like Jericho puts this moment before the scroll, and your prayer streak starts in the parking lot, not at the bedside.
 
 ## Is there a special Friday morning prayer before work?
 
@@ -117,7 +117,7 @@ Match the prayer to the morning you actually wake up into. On a quiet weekday, t
 | Nurse's shift prayer | Any | Hospital, before shift | Under 1 min |
 | Friday prayer | Any | Friday mornings | Under 1 min |
 
-If you keep missing the moment, [FirstAmen](https://firstamen.com) makes the alarm the accountability: no dismiss button, so you pray before the day starts. It is Android-only, CAD 3.99/week or CAD 49.99/year.
+If you keep missing the moment, [Jericho](https://repdbylove.com/jericho) makes the alarm the accountability: no dismiss button, so you pray before the day starts. It is Android-only, CAD 3.99/week or CAD 49.99/year.
 
 ## How can I make a prayer before work a daily habit in a busy office?
 
@@ -129,9 +129,9 @@ An office morning gives you one reliable fixed point: the alarm. Everything afte
 
 Snoozing resets the decision. Each time you snooze, you choose again whether to pray, and at 6:40 a.m. the honest answer is usually no. The wake-up moment is also the phone-first moment, where the habit breaks for most lapsed routines. Remove the dismiss button and the choice disappears: you pick up the phone, and the prayer is already there.
 
-### How a prayer alarm like FirstAmen fits
+### How a prayer alarm like Jericho fits
 
-FirstAmen (firstamen.com) is built around exactly this mechanic: a prayer alarm with no dismiss button, so the intention to pray becomes a forced morning habit rather than a hope. Set it for your office wake-up time, pray the short text from earlier in this guide, then start the day.
+Jericho (repdbylove.com/jericho) is built around exactly this mechanic: a prayer alarm with no dismiss button, so the intention to pray becomes a forced morning habit rather than a hope. Set it for your office wake-up time, pray the short text from earlier in this guide, then start the day.
 
 ## FAQ
 
@@ -149,7 +149,7 @@ Yes. Silence works, especially in a shared office where speaking aloud is awkwar
 
 ### How do I remember to pray before work when I grab my phone first thing?
 
-Anchor the prayer to the alarm, because that is the one fixed point in an office morning. If your alarm has a dismiss button, you will usually dismiss it and scroll. A prayer alarm like FirstAmen removes the dismiss button, so picking up the phone means praying first. No willpower required, and the streak starts at wake-up.
+Anchor the prayer to the alarm, because that is the one fixed point in an office morning. If your alarm has a dismiss button, you will usually dismiss it and scroll. A prayer alarm like Jericho removes the dismiss button, so picking up the phone means praying first. No willpower required, and the streak starts at wake-up.
 
 ### Do I need to pray before work at all if I already did morning devotions?
 

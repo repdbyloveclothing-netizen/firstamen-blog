@@ -21,7 +21,7 @@ Mornings can fill quickly with messages, plans, and worries. Taking a brief mome
 
 The Psalms offer a simple picture of morning prayer. In Psalm 5:3, David says, "In the morning, Lord, you hear my voice" (NIV), then describes bringing his requests to God. You can [read the verse in context](https://www.biblegateway.com/verse/en/Psalm%205%3A3). A morning prayer can be as straightforward as that: speak honestly, then carry on with the day.
 
-There's no single correct time or routine. If your mornings are busy, a short prayer while you make coffee or get ready still counts. The point isn't to perform a perfect ritual; it's to make a little room for connection. If you want the words for a whole week, you can borrow from [a morning prayer for the day](https://repdbyloveclothing-netizen.github.io/firstamen-blog/morning-prayer-for-the-day/).
+There's no single correct time or routine. If your mornings are busy, a short prayer while you make coffee or get ready still counts. The point isn't to perform a perfect ritual; it's to make a little room for connection. If you want the words for a whole week, you can borrow from [a morning prayer for the day](https://repdbylove.com/jericho/blog/morning-prayer-for-the-day/).
 
 ## Why does morning prayer get skipped?
 
@@ -31,7 +31,7 @@ If you mean to pray but don't get to it, you're not alone. A few everyday habits
 2. **The phone grab.** Checking messages or the news can pull your attention in several directions before you've had a quiet moment.
 3. **No fixed trigger.** "I'll pray when I have time" is easy to forget because it isn't connected to something you already do.
 
-These aren't signs that you lack faith or discipline. They're cues that your routine might need a simple, dependable starting point, and [waking up early for prayer](https://repdbyloveclothing-netizen.github.io/firstamen-blog/how-to-wake-up-early/) gets easier once the first minute is decided for you.
+These aren't signs that you lack faith or discipline. They're cues that your routine might need a simple, dependable starting point, and [waking up early for prayer](https://repdbylove.com/jericho/blog/how-to-wake-up-early/) gets easier once the first minute is decided for you.
 
 ![Phone and open Bible on a cream bedside table in gentle morning light](https://cdn.marblism.com/tQBmL38D2oM.webp)
 
@@ -45,15 +45,15 @@ Try these steps tonight, then give them a go tomorrow. Keep the plan small enoug
 4. **Say the prayer aloud.** Speaking gives your attention something to follow. You can read from a note by your bed if remembering the words feels difficult.
 5. **Mark the moment.** Use a calendar, journal, or simple checkmark to notice when you've prayed. Tracking is a reminder of your effort, not a scorecard for your faith.
 
-If you want to pray before work, try this before getting dressed or making breakfast, and use [a prayer before starting work](https://repdbyloveclothing-netizen.github.io/firstamen-blog/prayer-before-starting-to-work/) when the day ahead feels heavy. You can also adjust the routine when life changes. A shift schedule, children waking early, or a rough night may call for a different cue or time.
+If you want to pray before work, try this before getting dressed or making breakfast, and use [a prayer before starting work](https://repdbylove.com/jericho/blog/prayer-before-starting-to-work/) when the day ahead feels heavy. You can also adjust the routine when life changes. A shift schedule, children waking early, or a rough night may call for a different cue or time.
 
 ## Can a prayer alarm help?
 
-FirstAmen is an Android prayer alarm designed to make prayer the first step of your morning. There's no standard dismiss button: the alarm stops when you recite the prayer aloud. Its live voice check looks for the prayer's meaningful words and is designed to allow for accents and small slips. Audio is never recorded or stored; on most modern phones, voice analysis happens on-device. FirstAmen also offers personalized prayers, a daily streak, and an ad-free experience.
+Jericho is an Android prayer alarm designed to make prayer the first step of your morning. There's no standard dismiss button: the alarm stops when you recite the prayer aloud. Its live voice check looks for the prayer's meaningful words and is designed to allow for accents and small slips. Audio is never recorded or stored; on most modern phones, voice analysis happens on-device. Jericho also offers personalized prayers, a daily streak, and an ad-free experience.
 
-![FirstAmen prayer displayed on screen while the alarm listens](https://cdn.marblism.com/pa9ccdWd_tX.webp)
+![Jericho prayer displayed on screen while the alarm listens](https://cdn.marblism.com/pa9ccdWd_tX.webp)
 
-FirstAmen is available for Android through [Google Play](https://play.google.com/store/apps/details?id=com.rork.firstamen). You can learn more about [FirstAmen by REPDBYLOVE](https://repdbylove.com/firstamen).
+Jericho is available for Android through [Google Play](https://play.google.com/store/apps/details?id=com.rork.firstamen). You can learn more about [Jericho by REPDBYLOVE](https://repdbylove.com/jericho).
 
 ## Morning prayer questions
 
@@ -71,6 +71,6 @@ Attach prayer to a reliable part of your existing routine, like turning off your
 
 ### Is there an app that makes you pray before your alarm turns off?
 
-FirstAmen is an Android prayer alarm that stops after you recite the displayed prayer out loud. It has no standard dismiss button, and its live voice check verifies that you've spoken the prayer. The app is available through Google Play; check the listing for current availability and details.
+Jericho is an Android prayer alarm that stops after you recite the displayed prayer out loud. It has no standard dismiss button, and its live voice check verifies that you've spoken the prayer. The app is available through Google Play; check the listing for current availability and details.
 
 Tomorrow morning, begin with this prayer and take the day one step at a time.

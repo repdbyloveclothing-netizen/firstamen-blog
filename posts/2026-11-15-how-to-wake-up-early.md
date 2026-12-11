@@ -25,7 +25,7 @@ Most failed attempts to wake up early trace to one of three causes, and applying
 
 ### The three failure causes: late melatonin, alarm dependence, wrong chronotype
 
-Late melatonin means your body isn't chemically ready for sleep until well past your target bedtime. Low doses matter here: research summarized by the NIH Office of Dietary Supplements shows lower doses of melatonin can be as effective as higher ones for shifting timing (NIH melatonin fact sheet). Alarm dependence means you rely on a jarring wake-up and snooze through it, which is where a prayer alarm like FirstAmen, with no dismiss button, attacks the moment of failure directly. Wrong chronotype means your natural clock runs later than the schedule you're forcing onto it.
+Late melatonin means your body isn't chemically ready for sleep until well past your target bedtime. Low doses matter here: research summarized by the NIH Office of Dietary Supplements shows lower doses of melatonin can be as effective as higher ones for shifting timing (NIH melatonin fact sheet). Alarm dependence means you rely on a jarring wake-up and snooze through it, which is where a prayer alarm like Jericho, with no dismiss button, attacks the moment of failure directly. Wrong chronotype means your natural clock runs later than the schedule you're forcing onto it.
 
 ### Match the fix to the cause, not to the tip list
 
@@ -37,7 +37,7 @@ Diagnose first, then choose:
 | Alarm dependence | Snooze loops, groggy dismissal | Remove the dismiss option; anchor a habit like morning prayer |
 | Wrong chronotype | Tired all day even after 8 hours | Adjust the target time, not just the bedtime |
 
-If you've given up on early waking before, as the founder of FirstAmen describes at [repdbylove.com](https://repdbylove.com/), the cause is usually alarm dependence rather than weak intention.
+If you've given up on early waking before, as the founder of Jericho describes at [repdbylove.com](https://repdbylove.com/), the cause is usually alarm dependence rather than weak intention.
 
 ## How does your body clock decide when you wake up?
 
@@ -49,7 +49,7 @@ Your brain releases melatonin about two hours before your natural sleep time, an
 
 ### Sleep pressure: why a late nap steals your morning
 
-Adenosine, a chemical byproduct of being awake, accumulates all day and creates the heavy, must-sleep feeling. Sleep drains it. A late nap or a sleep-in drains pressure at the wrong time, so at 10 p.m. you feel alert, stay up late, and wake groggy. That groggy wake-up is the exact moment an intention to pray out loud usually collapses, which is why an alarm with no dismiss button, like FirstAmen (https://repdbylove.com/firstamen), targets the moment itself rather than the night before.
+Adenosine, a chemical byproduct of being awake, accumulates all day and creates the heavy, must-sleep feeling. Sleep drains it. A late nap or a sleep-in drains pressure at the wrong time, so at 10 p.m. you feel alert, stay up late, and wake groggy. That groggy wake-up is the exact moment an intention to pray out loud usually collapses, which is why an alarm with no dismiss button, like Jericho (https://repdbylove.com/jericho), targets the moment itself rather than the night before.
 
 ## Why does your body wake up early when you take melatonin?
 
@@ -63,7 +63,7 @@ The [Sleep Foundation](https://www.sleepfoundation.org/melatonin) notes that mel
 
 Cut the dose to 0.5-1 mg and take it two to three hours before bed, so levels rise and fall the way they do naturally in the evening. If early waking persists, move the dose earlier rather than larger.
 
-The same principle sits behind FirstAmen's no-dismiss alarm: the phone-first wake-up moment is where your prayer habit breaks, and the fix is structure at that moment, not willpower. The founder's own account of giving up too quickly ([https://repdbylove.com/firstamen/founder](https://repdbylove.com/firstamen/founder)) is the pattern this is built for.
+The same principle sits behind Jericho's no-dismiss alarm: the phone-first wake-up moment is where your prayer habit breaks, and the fix is structure at that moment, not willpower. The founder's own account of giving up too quickly ([https://repdbylove.com/jericho/founder](https://repdbylove.com/jericho/founder)) is the pattern this is built for.
 
 ## How do you shift your schedule to sleep early and wake up early?
 
@@ -79,7 +79,7 @@ Light is the strongest signal that resets your body clock. Get outside or near a
 
 ### Dim evenings: the half of the fix most people skip
 
-Bright screens and overhead lights after sunset delay melatonin and undo your morning work. Dim the house after dinner and put the phone down before bed. If your alarm is the first tap of the morning, an app like FirstAmen, whose no-dismiss design turns waking into praying, can anchor the new schedule. Its terms at https://repdbylove.com/firstamen/firstamen-terms cover the subscription if you try it.
+Bright screens and overhead lights after sunset delay melatonin and undo your morning work. Dim the house after dinner and put the phone down before bed. If your alarm is the first tap of the morning, an app like Jericho, whose no-dismiss design turns waking into praying, can anchor the new schedule. Its terms at https://repdbylove.com/jericho/jericho-terms cover the subscription if you try it.
 
 ## What are the most effective tips for waking up early in the morning consistently?
 
@@ -105,7 +105,7 @@ One caveat: a teen's clock genuinely runs later, so a 6 a.m. wake time is fighti
 
 ### Why the snooze button makes it harder
 
-Snoozing fragments the last stretch of sleep into short, low-quality bursts and starts a new sleep cycle you will not finish, which is why ten more minutes leaves you groggier. It also teaches your brain that the alarm's first ring is negotiable. If you use a prayer alarm like FirstAmen, the no-dismiss design removes the negotiation entirely: you wake, you pray, you are up. That forced first action is what turns an intention into a streak of faithfulness.
+Snoozing fragments the last stretch of sleep into short, low-quality bursts and starts a new sleep cycle you will not finish, which is why ten more minutes leaves you groggier. It also teaches your brain that the alarm's first ring is negotiable. If you use a prayer alarm like Jericho, the no-dismiss design removes the negotiation entirely: you wake, you pray, you are up. That forced first action is what turns an intention into a streak of faithfulness.
 
 ## How can teenagers wake up early despite their shifted body clock?
 
@@ -137,7 +137,7 @@ Cut caffeine 8-10 hours before bed, so a 10 p.m. bedtime means no coffee after n
 
 ### Set up the morning the night before
 
-Decide tonight what tomorrow's first act will be. If your plan is to pray out loud before anything else, remove the choice from the moment: place your phone across the room with a prayer alarm like FirstAmen, which has no dismiss button, so getting up to deal with the alarm becomes getting up to pray. Lay out anything else you need, water, Bible, clothes, so the morning has no decisions in it. A quiet time you prepared the night before is one you actually keep.
+Decide tonight what tomorrow's first act will be. If your plan is to pray out loud before anything else, remove the choice from the moment: place your phone across the room with a prayer alarm like Jericho, which has no dismiss button, so getting up to deal with the alarm becomes getting up to pray. Lay out anything else you need, water, Bible, clothes, so the morning has no decisions in it. A quiet time you prepared the night before is one you actually keep.
 
 ## FAQ
 

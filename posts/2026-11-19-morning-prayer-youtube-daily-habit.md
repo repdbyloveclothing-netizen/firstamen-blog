@@ -15,7 +15,7 @@ keywords: morning prayer youtube, youtube morning prayer, morning prayer hebrew,
 - Pray along out loud rather than passively listening, since spoken prayer turns a video into actual prayer.
 - Pick the shortest video you will actually finish on your worst morning, not your best.
 - Use YouTube as the content of your quiet time, not the trigger, because searching for a video at 6 a.m. adds a decision where streaks die.
-- A no-dismiss prayer alarm app like FirstAmen beats YouTube when your problem is a broken streak, not a lack of variety.
+- A no-dismiss prayer alarm app like Jericho beats YouTube when your problem is a broken streak, not a lack of variety.
 
 You can build a real daily morning prayer habit with free YouTube videos: pick a tradition and channel type that fits your schedule, pray along out loud rather than passively listening, and anchor the video to a fixed wake-up moment so the phone that tempts you to scroll becomes the cue to pray. This guide compares Shacharit, Fajr, grace-for-purpose style prayers, and Kreupasanam, then shows when a dedicated prayer alarm app works better.
 
@@ -35,7 +35,7 @@ Search Shacharit or Fajr and you find longer recordings, often 20 minutes to an 
 
 Parishes and ministries stream morning services or daily devotions at a scheduled hour. These are communal and time-bound: you join when they happen, not whenever you wake.
 
-All three share one weakness: YouTube has no way to make you press play before you scroll. That gap is what a dedicated [prayer alarm](https://repdbylove.com/firstamen) is built to close, and it is why many lapsed viewers eventually look for more accountability than an autoplay queue provides.
+All three share one weakness: YouTube has no way to make you press play before you scroll. That gap is what a dedicated [prayer alarm](https://repdbylove.com/jericho) is built to close, and it is why many lapsed viewers eventually look for more accountability than an autoplay queue provides.
 
 ## How do Jewish morning prayers (Shacharit) differ from Islamic Fajr on YouTube?
 
@@ -49,7 +49,7 @@ Shacharit videos usually follow a fixed liturgy: blessings, the Shema, and the A
 
 Fajr videos center on Quran recitation, frequently opening with the adhan or a recited portion of Surah Al-Fajr. Because Fajr is tied to dawn, many videos are timed aids: recitations you play at first light, often with the Arabic text displayed for those praying along. Length varies more than Shacharit, from a few minutes of recitation to extended sessions.
 
-What both share is fixedness. If your own morning prayer keeps collapsing at the snooze button, the lesson from both is that structure beats intention. That is the same problem behind FirstAmen's no-dismiss design, which grew out of [the founder's own struggle to stay faithful](https://repdbylove.com/firstamen/founder).
+What both share is fixedness. If your own morning prayer keeps collapsing at the snooze button, the lesson from both is that structure beats intention. That is the same problem behind Jericho's no-dismiss design, which grew out of [the founder's own struggle to stay faithful](https://repdbylove.com/jericho/founder).
 
 ## What is 'grace for purpose' style morning prayer and who is it for?
 
@@ -61,11 +61,11 @@ It wins on friction. A structured liturgy like Shacharit, the Jewish morning ser
 
 ### Listening vs praying along
 
-Passive listening feels like prayer but often isn't. The fix is small: pray out loud after the video ends, or pause and respond to each line. If you keep breaking the habit at the wake-up moment, an alarm that won't let you snooze past your intention, like [FirstAmen](https://repdbylove.com/), pairs well with any video you choose.
+Passive listening feels like prayer but often isn't. The fix is small: pray out loud after the video ends, or pause and respond to each line. If you keep breaking the habit at the wake-up moment, an alarm that won't let you snooze past your intention, like [Jericho](https://repdbylove.com/), pairs well with any video you choose.
 
 ## What is Kreupasanam morning prayer and why do people search for it?
 
-Kreupasanam is a Marian devotion centre in Kerala, India, known for its live-streamed morning prayers and testimonies of healing. The daily broadcasts follow a Catholic charismatic format: scripture, intercession, and personal witness shared by people whose prayers were answered. People search for "Kreupasanam morning prayer YouTube" because the live schedule gives them a fixed time to show up, and the testimonies give them a reason to believe their own morning prayer will matter. Watching alongside thousands of others praying at the same hour substitutes for an accountability partner. The catch is the same as with any YouTube routine: the video ends, the phone stays in your hand, and the streak of faithfulness depends on you remembering tomorrow. Pairing a set video with a prayer alarm that has no dismiss button, like FirstAmen, moves the accountability to the moment you actually wake up (see [how we handle your data](https://repdbylove.com/firstamen/firstamen-privacy)).
+Kreupasanam is a Marian devotion centre in Kerala, India, known for its live-streamed morning prayers and testimonies of healing. The daily broadcasts follow a Catholic charismatic format: scripture, intercession, and personal witness shared by people whose prayers were answered. People search for "Kreupasanam morning prayer YouTube" because the live schedule gives them a fixed time to show up, and the testimonies give them a reason to believe their own morning prayer will matter. Watching alongside thousands of others praying at the same hour substitutes for an accountability partner. The catch is the same as with any YouTube routine: the video ends, the phone stays in your hand, and the streak of faithfulness depends on you remembering tomorrow. Pairing a set video with a prayer alarm that has no dismiss button, like Jericho, moves the accountability to the moment you actually wake up (see [how we handle your data](https://repdbylove.com/jericho/jericho-privacy)).
 
 ## Which morning prayer tradition fits your schedule? A side-by-side comparison
 
@@ -102,11 +102,11 @@ The honest hierarchy: pray out loud along with the video, listen when you're bar
 
 YouTube fails at the moment that matters most: waking up. You reach for your phone, see a notification, and the prayer video competes with everything else on the screen. There is nothing forcing the video to play before you start scrolling, so the intention to pray depends entirely on willpower you do not have at 6 a.m.
 
-A dedicated prayer alarm app removes that choice. FirstAmen has no dismiss button, so you cannot silence it the way you snooze a normal alarm. The alarm itself becomes the accountability: pray first, then start your day.
+A dedicated prayer alarm app removes that choice. Jericho has no dismiss button, so you cannot silence it the way you snooze a normal alarm. The alarm itself becomes the accountability: pray first, then start your day.
 
-### Running FirstAmen through the same criteria
+### Running Jericho through the same criteria
 
-By the standards earlier sections applied to YouTube videos, FirstAmen wins on consistency and loses on variety. You get one structured daily prayer at a fixed time, not a library of traditions to browse. If you want to explore Shacharit, Fajr, or Kreupasanam recordings, YouTube is the better tool. If your problem is a broken streak of faithfulness, a prayer alarm with no dismiss button is built for exactly that.
+By the standards earlier sections applied to YouTube videos, Jericho wins on consistency and loses on variety. You get one structured daily prayer at a fixed time, not a library of traditions to browse. If you want to explore Shacharit, Fajr, or Kreupasanam recordings, YouTube is the better tool. If your problem is a broken streak of faithfulness, a prayer alarm with no dismiss button is built for exactly that.
 
 ## FAQ
 
@@ -120,12 +120,12 @@ Pick the shortest video you will actually finish on your worst morning, not your
 
 ### Can you set a YouTube video as your morning alarm?
 
-Not reliably. You can place a video on your home screen or set a phone alarm that points to it, but YouTube cannot force itself to play before you start scrolling. A dedicated prayer alarm app like FirstAmen closes that gap with no dismiss button, so prayer happens before the day does.
+Not reliably. You can place a video on your home screen or set a phone alarm that points to it, but YouTube cannot force itself to play before you start scrolling. A dedicated prayer alarm app like Jericho closes that gap with no dismiss button, so prayer happens before the day does.
 
 ### Do you have to understand Hebrew or Arabic to benefit from Shacharit or Fajr videos?
 
 No. Many Shacharit videos include transliteration on screen, and Fajr videos often display the Arabic text for those praying along. The fixed structure carries you even without full comprehension, though following the meaning deepens over time. Shorter Shacharit-at-home guides exist specifically for people learning without a congregation.
 
-### Are morning prayer apps like FirstAmen free?
+### Are morning prayer apps like Jericho free?
 
-FirstAmen offers a single structured daily prayer at a fixed time rather than a library of traditions to browse, and it costs nothing to start using it. YouTube remains free too, so the real trade-off is not price but accountability: a no-dismiss alarm versus an autoplay queue that depends on your willpower at 6 a.m.
+Jericho offers a single structured daily prayer at a fixed time rather than a library of traditions to browse, and it costs nothing to start using it. YouTube remains free too, so the real trade-off is not price but accountability: a no-dismiss alarm versus an autoplay queue that depends on your willpower at 6 a.m.

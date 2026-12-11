@@ -48,7 +48,7 @@ Four steps. All of them small enough to survive a bad night.
 3. **Say it out loud.** Spoken words keep you from drifting back into the list. They also make the prayer something that happened rather than something you meant.
 4. **Write tonight's version before bed.** Not a full prayer, just three words. "Coffee. Rachel. Work." In the morning you will not compose anything, so have something to say.
 
-For a fuller starting point, this [prayer to start the day](https://repdbyloveclothing-netizen.github.io/firstamen-blog/prayer-to-start-the-day/) works alongside this one, and if you want a different prayer for each weekday there is [a morning prayer for the day](https://repdbyloveclothing-netizen.github.io/firstamen-blog/morning-prayer-for-the-day/) with seven of them.
+For a fuller starting point, this [prayer to start the day](https://repdbylove.com/jericho/blog/prayer-to-start-the-day/) works alongside this one, and if you want a different prayer for each weekday there is [a morning prayer for the day](https://repdbylove.com/jericho/blog/morning-prayer-for-the-day/) with seven of them.
 
 ![Phone and open Bible on a cream bedside table with folded hands in soft morning light](https://cdn.marblism.com/tQBmL38D2oM.webp)
 
@@ -66,13 +66,13 @@ Most habits do not die because someone stopped caring. They die because one busy
 
 So on the loud mornings, do the smallest version. One sentence, out loud, feet on the floor: "Thank You for this morning. Help me begin this day with You." That is enough. A minute of prayer you actually said beats ten minutes you are still planning for a calmer morning.
 
-If mornings are where consistency keeps slipping, [an accountability partner for morning prayer](https://repdbyloveclothing-netizen.github.io/firstamen-blog/why-you-need-an-accountability-partner/) can help, because someone else's expectation is a cue you cannot quietly ignore.
+If mornings are where consistency keeps slipping, [an accountability partner for morning prayer](https://repdbylove.com/jericho/blog/why-you-need-an-accountability-partner/) can help, because someone else's expectation is a cue you cannot quietly ignore.
 
-## Where does FirstAmen fit?
+## Where does Jericho fit?
 
 If the prayer keeps getting lost in the first two minutes of the day, the alarm itself can hold the moment for you.
 
-FirstAmen is a prayer alarm built for Android. There is no standard dismiss button. When the alarm goes off, a prayer appears on the screen, and it stops only when you recite that prayer out loud. A live voice check listens for the meaningful words and is designed to allow for accents and small slips, so a hurried syllable does not count as having prayed.
+Jericho is a prayer alarm built for Android. There is no standard dismiss button. When the alarm goes off, a prayer appears on the screen, and it stops only when you recite that prayer out loud. A live voice check listens for the meaningful words and is designed to allow for accents and small slips, so a hurried syllable does not count as having prayed.
 
 Audio is never recorded or stored. On most modern phones the voice analysis happens on the device itself. It keeps a daily streak, it is ad-free, and it never sells your data. You can set your own prayer, including this gratitude one, and make it the first thing you say each morning. It is on [Google Play](https://play.google.com/store/apps/details?id=com.rork.firstamen) if you would like to try it.
 

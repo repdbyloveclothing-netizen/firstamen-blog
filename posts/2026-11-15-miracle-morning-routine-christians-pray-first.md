@@ -42,7 +42,7 @@ SAVERS stands for Silence, Declarations, Visualization, Exercise, Reading, Scrib
 
 ### Silence: prayer before your phone
 
-Silence comes first for a reason: if the first thing you do is scroll, the quiet time never happens. Put the phone across the room the night before, then pray out loud for two minutes when the alarm sounds. An alarm with no dismiss button, like FirstAmen, turns that intention into a forced habit — the alarm keeps ringing until you actually get up and pray. [FirstAmen's privacy policy](https://repdbylove.com/firstamen/firstamen-privacy) explains what happens to your data.
+Silence comes first for a reason: if the first thing you do is scroll, the quiet time never happens. Put the phone across the room the night before, then pray out loud for two minutes when the alarm sounds. An alarm with no dismiss button, like Jericho, turns that intention into a forced habit — the alarm keeps ringing until you actually get up and pray. [Jericho's privacy policy](https://repdbylove.com/jericho/jericho-privacy) explains what happens to your data.
 
 ### Declarations and Visualization for believers
 
@@ -62,7 +62,7 @@ Silence is the hardest state for an ADHD brain to enter at 6 a.m. Swap the order
 
 ### Use external friction instead of willpower
 
-The honest truth about ADHD mornings is that willpower at wake-up is the weakest resource you have, so the routine has to be enforced by something outside your head. A 2009 study from University College London found habits take a median 66 days to form, not 21, which means the mechanism holding your streak together matters more than motivation (see Lally et al., European Journal of Social Psychology). This is where a prayer alarm with no dismiss button earns its keep: when your phone wakes you and the only way forward is to pray out loud first, the decision is already made before your executive function clocks in. FirstAmen is built on exactly that model, and its [terms of service](https://repdbylove.com/firstamen/firstamen-terms) spell out the subscription commitment. Apps like Awakenn and Morning Grace work in the same category, so compare enforcement style, not feature lists.
+The honest truth about ADHD mornings is that willpower at wake-up is the weakest resource you have, so the routine has to be enforced by something outside your head. A 2009 study from University College London found habits take a median 66 days to form, not 21, which means the mechanism holding your streak together matters more than motivation (see Lally et al., European Journal of Social Psychology). This is where a prayer alarm with no dismiss button earns its keep: when your phone wakes you and the only way forward is to pray out loud first, the decision is already made before your executive function clocks in. Jericho is built on exactly that model, and its [terms of service](https://repdbylove.com/jericho/jericho-terms) spell out the subscription commitment. Apps like Awakenn and Morning Grace work in the same category, so compare enforcement style, not feature lists.
 
 ### Keep blocks to three minutes or less
 
@@ -91,7 +91,7 @@ Skincare slots into SAVERS as a companion to Silence, not a seventh step. You al
 
 ### Pair skincare with your silence step
 
-Run the water, wash, and let the routine's physical rhythm carry you into your quiet time. If you use FirstAmen's no-dismiss alarm, your prayer starts before you reach the sink, so the face routine becomes the bridge from praying to the rest of your morning.
+Run the water, wash, and let the routine's physical rhythm carry you into your quiet time. If you use Jericho's no-dismiss alarm, your prayer starts before you reach the sink, so the face routine becomes the bridge from praying to the rest of your morning.
 
 ### A three-step face routine that fits any schedule
 
@@ -125,9 +125,9 @@ Pick a single habit you can do in under two minutes, like praying out loud for o
 
 Most prayer and devotional apps assume you will open them. That assumption breaks exactly where your streak does: the phone-first wake-up moment, when you are half asleep and a dismiss button is one thumb-tap away. So judge these apps on three things: does the alarm itself force the habit, does prayer come before anything else on the screen, and does the streak of faithfulness survive a bad night. Price matters less than whether the mechanism survives your groggiest morning.
 
-### How FirstAmen scores on its own criteria
+### How Jericho scores on its own criteria
 
-FirstAmen's answer is structural: no dismiss button, so the alarm becomes the accountability and "pray first, then start your day" is the forced first step, not an optional extra. The honest trade-off is that a mechanism this strict only works if you actually want to be held to it; if you would rather snooze into a softer devotional, Awakenn, Morning Grace, Hallow, or Bible Alarm: WakePray Daily may fit better. For the lapsed-but-intending reader, strict is the point.
+Jericho's answer is structural: no dismiss button, so the alarm becomes the accountability and "pray first, then start your day" is the forced first step, not an optional extra. The honest trade-off is that a mechanism this strict only works if you actually want to be held to it; if you would rather snooze into a softer devotional, Awakenn, Morning Grace, Hallow, or Bible Alarm: WakePray Daily may fit better. For the lapsed-but-intending reader, strict is the point.
 
 ## FAQ
 

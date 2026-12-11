@@ -60,7 +60,7 @@ Four things that help on the mornings when you have nothing left.
 3. **Keep it to what you can say.** One sentence you finish beats ten you abandon.
 4. **Ask for today, not for the month.** "Give us this day our daily bread" is the pattern Jesus gave his friends. Strength seems to work the same way. It arrives for the day you are in, not in advance for the week you are dreading.
 
-Pray it again at lunch. Strength is replenished, not stockpiled, and most people ask once at the hour they feel weakest, then assume nothing came of it. If the heavy thing is your work, [a prayer before starting work](https://repdbyloveclothing-netizen.github.io/firstamen-blog/prayer-before-starting-to-work/) is a good second one for midday.
+Pray it again at lunch. Strength is replenished, not stockpiled, and most people ask once at the hour they feel weakest, then assume nothing came of it. If the heavy thing is your work, [a prayer before starting work](https://repdbylove.com/jericho/blog/prayer-before-starting-to-work/) is a good second one for midday.
 
 ![Phone and an open Bible on a cream bedside table with folded hands in soft morning light](https://cdn.marblism.com/tQBmL38D2oM.webp)
 
@@ -68,11 +68,11 @@ Pray it again at lunch. Strength is replenished, not stockpiled, and most people
 
 Heavy mornings are exactly when a prayer plan quietly disappears. You wake up already behind, and prayer is the first thing to go because it is the only thing nobody is waiting on. So give it a structure that does not depend on how you feel at 6:40.
 
-FirstAmen is a prayer alarm for Android built around that problem. There is no standard dismiss button. When the alarm goes off, your prayer appears on screen, and it stops only when you recite that prayer out loud. A live voice check listens for the meaningful words and is designed to allow for accents and small slips, so a tired mumble does not count as having prayed.
+Jericho is a prayer alarm for Android built around that problem. There is no standard dismiss button. When the alarm goes off, your prayer appears on screen, and it stops only when you recite that prayer out loud. A live voice check listens for the meaningful words and is designed to allow for accents and small slips, so a tired mumble does not count as having prayed.
 
-You can make this prayer your own, or write a different one for a different kind of week. It keeps a daily streak of the mornings you have actually prayed, which helps more than it sounds by day nine. Audio is never recorded or stored, and on most modern phones the voice analysis happens on the device itself. FirstAmen is ad-free and never sells your data. It is Android only, and it is on [Google Play](https://play.google.com/store/apps/details?id=com.rork.firstamen) if you want the first minute of the day held for you.
+You can make this prayer your own, or write a different one for a different kind of week. It keeps a daily streak of the mornings you have actually prayed, which helps more than it sounds by day nine. Audio is never recorded or stored, and on most modern phones the voice analysis happens on the device itself. Jericho is ad-free and never sells your data. It is Android only, and it is on [Google Play](https://play.google.com/store/apps/details?id=com.rork.firstamen) if you want the first minute of the day held for you.
 
-If you want somewhere to start beyond this prayer, [a prayer to start the day](https://repdbyloveclothing-netizen.github.io/firstamen-blog/prayer-to-start-the-day/) is a quieter one for ordinary mornings, and [what to do when you pray for a few days and then stop](https://repdbyloveclothing-netizen.github.io/firstamen-blog/i-pray-for-a-few-days-and-then-stop/) is for the week after a good start.
+If you want somewhere to start beyond this prayer, [a prayer to start the day](https://repdbylove.com/jericho/blog/prayer-to-start-the-day/) is a quieter one for ordinary mornings, and [what to do when you pray for a few days and then stop](https://repdbylove.com/jericho/blog/i-pray-for-a-few-days-and-then-stop/) is for the week after a good start.
 
 ## Common questions
 

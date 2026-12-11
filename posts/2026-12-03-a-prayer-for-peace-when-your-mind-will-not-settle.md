@@ -54,11 +54,11 @@ Three things, in this order.
 Four things that help a mind that wanders.
 
 1. **Pray out loud, even quietly.** A drifting mind is usually a silent one. Saying the words gives your mouth a job, and it is harder to start planning your day halfway through a sentence you are speaking.
-2. **Keep it short and repeat it.** One line, said slowly, ten times: "Lord, You are here. I am Yours. Settle me." Repetition is not empty when you mean it each time. [A short daily prayer rule](https://repdbyloveclothing-netizen.github.io/firstamen-blog/morning-prayer-orthodox-short-daily-rule/) is an old practice for exactly this reason.
+2. **Keep it short and repeat it.** One line, said slowly, ten times: "Lord, You are here. I am Yours. Settle me." Repetition is not empty when you mean it each time. [A short daily prayer rule](https://repdbylove.com/jericho/blog/morning-prayer-orthodox-short-daily-rule/) is an old practice for exactly this reason.
 3. **Open your eyes.** Closed eyes invite sleep and daydreaming. Look at one thing, a window or your own hands, and let it hold you there.
 4. **Come back without comment.** When you notice you have drifted, do not restart and do not scold yourself. Just return to the line. The returning is the practice.
 
-If you want a quieter prayer for an ordinary morning, [this one for the day ahead](https://repdbyloveclothing-netizen.github.io/firstamen-blog/morning-prayer-for-the-day/) is a good next step. If scripture is what slows your mind down, [a quiet time that actually sticks](https://repdbyloveclothing-netizen.github.io/firstamen-blog/quiet-time-bible-study-habit/) walks through keeping it short enough to do.
+If you want a quieter prayer for an ordinary morning, [this one for the day ahead](https://repdbylove.com/jericho/blog/morning-prayer-for-the-day/) is a good next step. If scripture is what slows your mind down, [a quiet time that actually sticks](https://repdbylove.com/jericho/blog/quiet-time-bible-study-habit/) walks through keeping it short enough to do.
 
 ## How do you keep this peace once the day starts?
 
@@ -66,9 +66,9 @@ Peace that only exists in a dark bedroom at 6:45 is not much use by nine.
 
 The prayer is one minute. The problem is the twenty minutes after it, when the phone comes on and the first hard thing arrives and the settled feeling goes with it. So put the prayer where your day actually begins.
 
-FirstAmen is a prayer alarm for Android built for that gap. There is no standard dismiss button. When the alarm goes off, your prayer is on screen, and it stops only when you say that prayer out loud. A live voice check listens for the meaningful words and is designed to allow for accents and small slips, so a mumbled half sentence does not count as having prayed.
+Jericho is a prayer alarm for Android built for that gap. There is no standard dismiss button. When the alarm goes off, your prayer is on screen, and it stops only when you say that prayer out loud. A live voice check listens for the meaningful words and is designed to allow for accents and small slips, so a mumbled half sentence does not count as having prayed.
 
-You can set the prayer above as your morning prayer, or use the short line on weeks when one sentence is all you have. Because you have to speak it, the loop in your head gets interrupted before it can run all morning. It keeps a daily streak of the mornings you actually prayed, which quietly does more than it sounds. Audio is never recorded or stored, and on most modern phones the voice analysis happens on the device itself. FirstAmen is ad-free and never sells your data. It is Android only, and it is on [Google Play](https://play.google.com/store/apps/details?id=com.rork.firstamen) if you want the first minute of the day held for you.
+You can set the prayer above as your morning prayer, or use the short line on weeks when one sentence is all you have. Because you have to speak it, the loop in your head gets interrupted before it can run all morning. It keeps a daily streak of the mornings you actually prayed, which quietly does more than it sounds. Audio is never recorded or stored, and on most modern phones the voice analysis happens on the device itself. Jericho is ad-free and never sells your data. It is Android only, and it is on [Google Play](https://play.google.com/store/apps/details?id=com.rork.firstamen) if you want the first minute of the day held for you.
 
 ## Common questions
 
@@ -86,6 +86,6 @@ Yes, and it is worth doing. Say the short version at your desk, quietly: "Lord, 
 
 ### What if my mind will not settle at all?
 
-Prayer is not a replacement for care. If your thoughts will not slow down for weeks, or you are not sleeping or eating properly, that is worth raising with a doctor or a pastor as well as bringing it to God. FirstAmen is not a medical tool, and it is not meant to be one.
+Prayer is not a replacement for care. If your thoughts will not slow down for weeks, or you are not sleeping or eating properly, that is worth raising with a doctor or a pastor as well as bringing it to God. Jericho is not a medical tool, and it is not meant to be one.
 
 Start with one spoken sentence tomorrow, before the day gets a chance to fill the silence. Naming the thing is halfway to putting it down.

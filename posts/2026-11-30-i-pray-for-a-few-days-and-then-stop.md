@@ -56,17 +56,17 @@ A short prayer that fits the moment:
 
 That is enough. It does not need to be the best prayer you have ever said, it needs to be the one you actually said.
 
-## Where does FirstAmen fit?
+## Where does Jericho fit?
 
-The fourth part above is what FirstAmen was built for, and it is worth being plain about why.
+The fourth part above is what Jericho was built for, and it is worth being plain about why.
 
-FirstAmen is a prayer alarm for Android with no standard dismiss button. When the alarm goes off, your prayer appears on the screen, and it stops only when you recite that prayer out loud. A live voice check listens for the meaningful words and is designed to allow for accents and small slips, so a tired mumble does not count as having prayed.
+Jericho is a prayer alarm for Android with no standard dismiss button. When the alarm goes off, your prayer appears on the screen, and it stops only when you recite that prayer out loud. A live voice check listens for the meaningful words and is designed to allow for accents and small slips, so a tired mumble does not count as having prayed.
 
 That does one specific thing for the four-day problem: it removes the moment prayer gets outrun. Your hand reaching for the phone no longer dismisses anything, it starts the prayer. The decision you make tonight is what happens tomorrow, and by day four there is nothing left to decide.
 
-It also keeps a daily streak of the mornings you have prayed, which turns the invisible habit into a visible one. Prayers can be personal to you, and audio is never recorded or stored. On most modern phones the voice analysis happens on the device itself. FirstAmen is ad-free and never sells your data. It is Android only, and it is on [Google Play](https://play.google.com/store/apps/details?id=com.rork.firstamen) if you want to try the four days again with something holding the moment.
+It also keeps a daily streak of the mornings you have prayed, which turns the invisible habit into a visible one. Prayers can be personal to you, and audio is never recorded or stored. On most modern phones the voice analysis happens on the device itself. Jericho is ad-free and never sells your data. It is Android only, and it is on [Google Play](https://play.google.com/store/apps/details?id=com.rork.firstamen) if you want to try the four days again with something holding the moment.
 
-If you would rather build the habit without an app first, [a prayer to start the day](https://repdbyloveclothing-netizen.github.io/firstamen-blog/prayer-to-start-the-day/) gives you words to write down tonight, and [an accountability partner for morning prayer](https://repdbyloveclothing-netizen.github.io/firstamen-blog/why-you-need-an-accountability-partner/) covers the "nothing notices when you skip" half of the problem.
+If you would rather build the habit without an app first, [a prayer to start the day](https://repdbylove.com/jericho/blog/prayer-to-start-the-day/) gives you words to write down tonight, and [an accountability partner for morning prayer](https://repdbylove.com/jericho/blog/why-you-need-an-accountability-partner/) covers the "nothing notices when you skip" half of the problem.
 
 ![Phone showing a prayer on screen on a cream bedside table in soft morning light](https://cdn.marblism.com/pa9ccdWd_tX.webp)
 

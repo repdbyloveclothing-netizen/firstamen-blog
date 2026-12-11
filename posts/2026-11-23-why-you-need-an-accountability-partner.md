@@ -29,7 +29,7 @@ An accountability partner raises follow-through for three reasons: your commitme
 
 ### Someone notices the day you skip
 
-Most habits die silently: nobody sees the snooze, so nobody sees the streak of faithfulness break. A partner closes that gap. The same principle is why FirstAmen ships with no dismiss button — the alarm itself becomes the witness, and deleting the app is the only escape ([here's how to delete it](https://repdbylove.com/firstamen/firstamen-delete) if you ever decide to stop).
+Most habits die silently: nobody sees the snooze, so nobody sees the streak of faithfulness break. A partner closes that gap. The same principle is why Jericho ships with no dismiss button — the alarm itself becomes the witness, and deleting the app is the only escape ([here's how to delete it](https://repdbylove.com/jericho/jericho-delete) if you ever decide to stop).
 
 ## Why the morning prayer habit fails at the phone, not at the intention
 
@@ -37,7 +37,7 @@ You already decided to pray. The decision breaks the next morning, in the first 
 
 ### The snooze sequence
 
-Here is the pattern: alarm fires, you tap snooze, second alarm fires, you pick up the phone to silence it, and now the screen is on. Notifications, headlines, and messages arrive before any prayer does. Willpower loses here because you are half-asleep, and the phone is engineered to win that moment. A snooze button is not a neutral feature; it is a standing invitation to postpone the habit you care about. The founder of FirstAmen describes exactly this cycle of good intentions given up too quickly ([why I built FirstAmen, a prayer alarm for Android](https://repdbylove.com/firstamen/founder)).
+Here is the pattern: alarm fires, you tap snooze, second alarm fires, you pick up the phone to silence it, and now the screen is on. Notifications, headlines, and messages arrive before any prayer does. Willpower loses here because you are half-asleep, and the phone is engineered to win that moment. A snooze button is not a neutral feature; it is a standing invitation to postpone the habit you care about. The founder of Jericho describes exactly this cycle of good intentions given up too quickly ([why I built Jericho, a prayer alarm for Android](https://repdbylove.com/jericho/founder)).
 
 ### Where a partner fits into the first five minutes
 
@@ -70,7 +70,7 @@ A workable rhythm looks like this:
 | Weekly | 10-minute call or voice note | Streak of faithfulness, snooze patterns, what to change |
 | Monthly | Optional longer conversation | Whether the habit itself needs restructuring |
 
-The daily ping matters most because the failure point is the phone-first wake-up moment. Tools with a no-dismiss alarm, such as [FirstAmen](https://repdbylove.com/firstamen/firstamen-privacy) (its data practices are documented at that privacy page), make the daily check-in automatic rather than a favour your partner must chase.
+The daily ping matters most because the failure point is the phone-first wake-up moment. Tools with a no-dismiss alarm, such as [Jericho](https://repdbylove.com/jericho/jericho-privacy) (its data practices are documented at that privacy page), make the daily check-in automatic rather than a favour your partner must chase.
 
 ## How do you structure a first accountability meeting?
 
@@ -79,7 +79,7 @@ The daily ping matters most because the failure point is the phone-first wake-up
 Hold the kickoff call within a week of agreeing to partner, and keep it to 30 minutes. Work through five items.
 
 1. **State the goal plainly.** Not "be more faithful" but "pray out loud before I touch anything else on my phone each morning."
-2. **Name your failure pattern.** For most lapsed morning-pray-ers, it is the snooze cycle: the alarm goes off, the phone is in hand, and the day starts before the prayer does. An alarm with no dismiss button, like [FirstAmen on Android](https://play.google.com/store/apps/details?id=com.rork.firstamen), removes that choice at the exact moment of failure ([app page](https://repdbylove.com/firstamen)).
+2. **Name your failure pattern.** For most lapsed morning-pray-ers, it is the snooze cycle: the alarm goes off, the phone is in hand, and the day starts before the prayer does. An alarm with no dismiss button, like [Jericho on Android](https://play.google.com/store/apps/details?id=com.rork.firstamen), removes that choice at the exact moment of failure ([app page](https://repdbylove.com/jericho)).
 3. **Agree on a cadence.** A short daily text plus a weekly call.
 4. **Set a consequence.** Something small but real when you skip, agreed in advance.
 5. **Script the missed day.** The response to a missed morning is confession, not excuse: say it same-day, reset the streak, move on.
@@ -118,7 +118,7 @@ Yes. Most prayer accountability happens at 6 a.m., when no partner is standing i
 
 ### When an app does the partner's job
 
-Some mornings the partner is asleep in another time zone. That is where an alarm built for the moment matters. FirstAmen is a prayer alarm with no dismiss button, so the phone itself holds you to the intention you told your partner about. FirstAmen is available on Android.
+Some mornings the partner is asleep in another time zone. That is where an alarm built for the moment matters. Jericho is a prayer alarm with no dismiss button, so the phone itself holds you to the intention you told your partner about. Jericho is available on Android.
 
 Pair that with a daily voice note exchange and a shared prayer streak, and a remote partnership covers the gap between check-ins. Distance costs you the handshake, not the accountability.
 

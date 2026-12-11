@@ -35,7 +35,7 @@ The best slot is the one your day cannot steal. Morning wins for most people bec
 
 If you plan morning prayer, the battle happens before your feet touch the floor. The phone is your alarm, so you reach for it while half asleep, and the same hand that silences the alarm opens a feed. That is where the intention dies, not at the devotional itself.
 
-Two fixes work at that exact moment. Put the phone across the room so standing up is part of waking. Or use an alarm with no dismiss button, like FirstAmen, which requires you to pray before the alarm stops. Build your quiet time onto the alarm instead of hoping willpower shows up.
+Two fixes work at that exact moment. Put the phone across the room so standing up is part of waking. Or use an alarm with no dismiss button, like Jericho, which requires you to pray before the alarm stops. Build your quiet time onto the alarm instead of hoping willpower shows up.
 
 ## Which bible study method fits your personality and schedule?
 
@@ -58,7 +58,7 @@ Verse mapping turns a single verse into a small research project: pull cross-ref
 
 ### Lectio divina for contemplatives short on time
 
-Lectio divina is reading a short passage several times and praying over the phrase that stands out. It needs no notebook, which makes it the best fit for the wake-up moment itself. If you pray out loud first thing and want scripture attached to that habit, this pairs naturally with a prayer alarm like FirstAmen, where the alarm itself starts the time.
+Lectio divina is reading a short passage several times and praying over the phrase that stands out. It needs no notebook, which makes it the best fit for the wake-up moment itself. If you pray out loud first thing and want scripture attached to that habit, this pairs naturally with a prayer alarm like Jericho, where the alarm itself starts the time.
 
 ### Reading plans for finishers who need momentum
 
@@ -88,7 +88,7 @@ The honest answer is that consistency is not rebuilt with willpower at 6 a.m. It
 
 A streak of faithfulness works when it measures return, not perfection. If your prayer streak resets after one missed morning, shame does the rest and you quit. Track "prayed at all this week" instead, and a bad Tuesday stops becoming a bad month.
 
-The deeper problem is the wake-up moment itself. You intend to pray, but the phone is in your hand first, and notifications win before intention does. Willpower loses that fight every time because the decision is made by whoever is most tired, which is you. A forced first step changes the mechanics: if the alarm will not stop until you pray, the choice is no longer "pray or don't," it is "pray or stand there." That is the design logic behind FirstAmen, our prayer alarm with no dismiss button, and it is worth naming where it stops.
+The deeper problem is the wake-up moment itself. You intend to pray, but the phone is in your hand first, and notifications win before intention does. Willpower loses that fight every time because the decision is made by whoever is most tired, which is you. A forced first step changes the mechanics: if the alarm will not stop until you pray, the choice is no longer "pray or don't," it is "pray or stand there." That is the design logic behind Jericho, our prayer alarm with no dismiss button, and it is worth naming where it stops.
 
 It gets you to the moment of prayer out loud; it does not write your devotional, choose your scripture, or hold you accountable the rest of the day. The alarm is the doorway. What you do in the room is still yours.
 
@@ -96,11 +96,11 @@ It gets you to the moment of prayer out loud; it does not write your devotional,
 
 The kit is small: a bible, a notebook, a pen, and optionally one app. Everything else is optional. If money is tight, a free bible app like YouVersion ([bible.com](https://www.bible.com)) covers the reading side, and the notebook can be any notepad you already own.
 
-The app question is really about which job you are hiring it for. If your failure point is the wake-up moment, you want a prayer alarm. FirstAmen removes the dismiss button entirely, so you cannot clear the alarm without stopping to pray. Bible Alarm: WakePray Daily and Awakenn work the same territory, pairing the alarm with scripture or prayer prompts. Morning Grace sits closer to a structured morning devotional that opens when you reach for it.
+The app question is really about which job you are hiring it for. If your failure point is the wake-up moment, you want a prayer alarm. Jericho removes the dismiss button entirely, so you cannot clear the alarm without stopping to pray. Bible Alarm: WakePray Daily and Awakenn work the same territory, pairing the alarm with scripture or prayer prompts. Morning Grace sits closer to a structured morning devotional that opens when you reach for it.
 
 If your failure point is later in the day, a devotional app fits better. Hallow leads that category with guided prayer sessions, though it is Catholic in orientation and subscription-based.
 
-An honest note on our own test: FirstAmen only solves the first ninety seconds of your quiet time. It gets you awake and praying out loud, but you still need the bible and notebook on the nightstand, placed there the evening before.
+An honest note on our own test: Jericho only solves the first ninety seconds of your quiet time. It gets you awake and praying out loud, but you still need the bible and notebook on the nightstand, placed there the evening before.
 
 ## How should your quiet time adapt during busy seasons like travel or new parenthood?
 

@@ -19,7 +19,7 @@ const UPSTREAM = (process.env.HEYCATCH_UPSTREAM || 'https://api.heycatch.ai/v1')
 const KEY = process.env.HEYCATCH_API_KEY || 'hck_lv_04c05753d17dd77c9e641ac0';
 const PORT = Number(process.env.LOCAL_FEED_PORT || 8787);
 const POSTS_DIR = process.env.POSTS_DIR || 'posts';
-const AUTHOR = { '@type': 'Organization', name: 'FirstAmen by REPDBYLOVE' };
+const AUTHOR = { '@type': 'Organization', name: 'Jericho by REPDBYLOVE' };
 
 const slugify = (t) => String(t || '').toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim()
   .replace(/[\s_]+/g, '-').replace(/-+/g, '-').slice(0, 80);
